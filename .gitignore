@@ -1,0 +1,6 @@
+# built devices and the zip: attached to releases instead
+dist/
+# local only
+backup-*/
+old-installer/
+__pycache__/
