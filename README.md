@@ -17,13 +17,14 @@ Each device is a single `.amxd` file. There is nothing else to install.
 - Windows or macOS
 
 > **Status:** developed and used on Windows. macOS is written for but has not been tested yet.
-> The first release follows once the single-file version is confirmed in Live; until then, build from source.
 > Reports are welcome in the issues.
 
 ## Install
 
-1. Download the zip from the [latest release](../../releases) and unzip it.
-2. Drag the `.amxd` files into Live's browser under **User Library**, or straight onto a track.
+1. Download the devices you want from the [releases page](../../releases). Each `.amxd` is its own download.
+2. Drag them into Live's browser under **User Library**, or straight onto a track.
+
+GitHub replaces the spaces in file names with dots (`Random.Simpler.amxd`). Rename the files if you like; it makes no difference to how they work.
 
 ## First use
 
@@ -54,7 +55,7 @@ folder again to rescan right away.
 python build_two.py
 ```
 
-writes the three devices into your Live User Library and `dist/Random Sample Devices.zip`.
+writes the three devices into your Live User Library and copies them to `dist/`.
 
 The `check_*.js` files test the logic outside Live. `check_device.js` plays through a first run on a
 fresh computer and needs Max's own Node:

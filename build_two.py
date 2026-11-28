@@ -1,7 +1,7 @@
 """Builds the three devices. Each .amxd carries its own code (randomsimpler.js in a [v8.codebox],
 indexer.js in a [node.codebox]), so a device is a single file that works on any computer with
-Live 12.4+: nothing to install next to it. Also writes dist/Random Sample Devices.zip to send to others."""
-import json, struct, time, os, zipfile
+Live 12.4+: nothing to install next to it. Also copies them to dist/ to send to others."""
+import json, struct, time, os, shutil
 
 YELLOW = [1.0, 0.76, 0.04, 1.0]
 M, N, C = "message", "newobj", "comment"
@@ -337,29 +337,9 @@ p.wire(5, 5, 33, 0)
 describe_loop(p)
 write_amxd(p, "Random Loop.amxd", 140, kind=b"aaaa", sub="Audio Effects/Max Audio Effect")
 
-# ---------------- what to send to other people ----------------
-README = """RANDOM SAMPLE DEVICES for Ableton Live
-======================================
-You need Ableton Live 12.4 or newer with Max for Live (included in Live Suite). Windows or Mac.
-
-INSTALL
-Drag the three .amxd files into Live's browser under User Library (or straight onto a track).
-There is nothing else to install.
-
-FIRST USE
-Random Simpler and Random Loop need to know where your samples are: click the "..." button in the
-device and choose your sample folder (sub-folders are included). It scans once; a big collection
-takes a moment. After that the list refreshes itself in the background.
-
-Random Simpler  put it on a MIDI track with a Simpler after it; press the button for a random sample.
-Random Seq      put it on a MIDI track, select an empty clip slot, press a pattern button.
-Random Loop     put it on an audio track, select a scene, press the button.
-"""
+# ---------------- copies to hand out: each one is attached to the GitHub release ----------------
 dist = os.path.join(HERE, "dist")
 os.makedirs(dist, exist_ok=True)
-zpath = os.path.join(dist, "Random Sample Devices.zip")
-with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
-    for f in BUILT:
-        z.write(f, os.path.basename(f))
-    z.writestr("README.txt", README.replace("\n", "\r\n"))
-print("wrote", zpath)
+for f in BUILT:
+    shutil.copy(f, dist)
+print("copied to", dist)
