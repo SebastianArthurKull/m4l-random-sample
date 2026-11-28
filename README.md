@@ -2,11 +2,11 @@
 
 Three Max for Live devices that pull random material out of your own sample library.
 
-| Device | Type | What it does |
-| --- | --- | --- |
-| **Random Simpler** | MIDI effect | Loads a random sample into the Simpler on the same track. Filter by search text, category (kick, snare, bass, pad ...) and key. |
-| **Random Loop** | Audio effect | Drops a random loop into the track's clip slot, warped and looping. Filter by loop type and key, tune it to the song's scale, quantise it, apply a groove. |
-| **Random Seq** | MIDI effect | Writes kick, hat and random percussion patterns into a clip, with a 16-step grid, swing, legato and grooves. |
+| Device | Type | What it does | Download |
+| --- | --- | --- | --- |
+| **Random Simpler** | MIDI effect | Loads a random sample into the Simpler on the same track. Filter by search text, category (kick, snare, bass, pad ...) and key. | [Random.Simpler.amxd](https://github.com/SebastianArthurKull/m4l-random-sample/releases/latest/download/Random.Simpler.amxd) |
+| **Random Loop** | Audio effect | Drops a random loop into the track's clip slot, warped and looping. Filter by loop type and key, tune it to the song's scale, quantise it, apply a groove. | [Random.Loop.amxd](https://github.com/SebastianArthurKull/m4l-random-sample/releases/latest/download/Random.Loop.amxd) |
+| **Random Seq** | MIDI effect | Writes kick, hat and random percussion patterns into a clip, with a 16-step grid, swing, legato and grooves. | [Random.Seq.amxd](https://github.com/SebastianArthurKull/m4l-random-sample/releases/latest/download/Random.Seq.amxd) |
 
 Each device is a single `.amxd` file. There is nothing else to install.
 
@@ -21,7 +21,7 @@ Each device is a single `.amxd` file. There is nothing else to install.
 
 ## Install
 
-1. Download the devices you want from the [releases page](../../releases). Each `.amxd` is its own download.
+1. Download the devices you want from the table above. Each `.amxd` is its own download; older versions are on the [releases page](../../releases).
 2. Drag them into Live's browser under **User Library**, or straight onto a track.
 
 GitHub replaces the spaces in file names with dots (`Random.Simpler.amxd`). Rename the files if you like; it makes no difference to how they work.
